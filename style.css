@@ -1,0 +1,70 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    padding: 20px;
+}
+
+
+select {
+    padding: 8px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Product card */
+div {
+    margin-bottom: 20px;
+}
+
+/* Smartphone section */
+img {
+    display: block;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+/* Button styling */
+button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Block styling */
+.Block {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    display: inline-block;
+    text-align: center;
+    line-height: 100px;
+    color: white;
+    font-size: 20px;
+}
+
+.Block1 {
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    display: inline-block;
+    text-align: center;
+    line-height: 100px;
+    color: white;
+    font-size: 20px;
+}

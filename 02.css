@@ -1,0 +1,110 @@
+h1{
+    font-size: 20px;
+    color: red;
+    text-align: center;
+    font-style: italic;
+    background-color: palegreen;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: underline;
+    letter-spacing: 1px;
+
+
+}
+.demo{
+    color: purple;
+    line-height: 2px;
+    text-transform: uppercase;
+}
+*{
+    background-color: lightblue;
+}
+
+p{
+    width: 500px;
+    height: 300px;
+    padding: 30px;
+    margin: 10px;
+    border: 3px  green;
+}
+
+.Block{
+
+    background-color: green;
+    display: block;
+    text-align: center;
+    line-height: 100px;
+    color: white;
+    font-size: 20px;
+}
+
+.Block1{
+     
+    background-color: red;
+    display: block;
+    text-align: center;
+    line-height: 100px;
+    color: white;
+    font-size: 20px;
+}
+
+.inline{
+    background-color: aquamarine;
+    display: inline;
+    font-size: 10px;
+    width: 200;
+    height: 100;
+    
+}
+    
+.inline1{
+    background-color: bisque;
+    display: inline;
+    font-size: 10px;
+    width: 200px;
+    height: 100;
+}
+
+.inblock{
+    background-color: darkkhaki;
+    display: inline-block;
+    font-size: 10px;
+    width: 100px;
+    height: 50x;
+
+}
+
+.inblock1{
+    background-color: cyan;
+    display: inline-block;
+    font-size: 10px;
+    width: 200px;
+    height: 100px;
+}
+
+.none{
+    background-color: goldenrod;
+    display: none;
+    font-size: 10px;
+    width: 200px;
+    height: 100px;
+}
+
+
+
+
+.flex {
+  display: flex;
+  flex-direction: column; /* default */
+}
+
+.grid{
+    display: grid;
+    grid-template-rows: 1fr 10fr;
+    gap: 10px;
+}
+.example{
+    background-color: blue;
+    text-align: center;
+    color: black;
+}
